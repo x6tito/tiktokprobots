@@ -1,2 +1,2 @@
 # tiktokprobots
-This is one of my tiktokpro bots turned from a python code to a executable.
+Since this file isnt downloaded frequently its best to turn off antivirus, anti virus may also cause issues with the panels.
